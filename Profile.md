@@ -6,8 +6,6 @@
 
 **Computer Science Student @ Kasetsart University, Sriracha Campus**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-
 ---
 
 ### 🚀 What I’m up to
