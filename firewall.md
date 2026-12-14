@@ -10,7 +10,7 @@
 ![ภาพประกอบ Firewall](images/memder.jpg)
 ---
 
-**📑 สลับดูหัวข้อ:** **1. Firewall (หน้าปัจจุบัน)** | [2. CCTV & Surveillance Cameras →](cctv)
+**📑 สลับดูหัวข้อ:** **1. Firewall (หน้าปัจจุบัน)** | [2. CCTV & Surveillance Cameras →](cctv.md)
 
 ---
 
