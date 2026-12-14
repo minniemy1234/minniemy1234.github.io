@@ -5,9 +5,9 @@
 
 ### 👥 สมาชิกกลุ่ม (คลิกที่ชื่อเพื่อดูหน้า GitHub Page ของแต่ละคน)
 * **1. Naramon Silakul (หน้าปัจจุบัน)**
-* [2. ชื่อเพื่อนคนที่ 2 ↗](https://username-friend2.github.io/)
-
-![ภาพประกอบ CCTV](images/cctv.jpg)
+* [2. Nisarat Kaewpok ↗](https://nisaratkaewpok.github.io/cctv)
+  
+![ภาพประกอบ CCTV](images/member.jpg)
 ---
 
 **📑 สลับดูหัวข้อ:** [← 1. Firewall](firewall.md) | **2. CCTV & Surveillance Cameras (หน้าปัจจุบัน)**
