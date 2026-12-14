@@ -10,7 +10,7 @@
 ![ภาพประกอบ CCTV](images/cctv.jpg)
 ---
 
-**📑 สลับดูหัวข้อ:** [← 1. Firewall](firewall) | **2. CCTV & Surveillance Cameras (หน้าปัจจุบัน)**
+**📑 สลับดูหัวข้อ:** [← 1. Firewall](firewall.md) | **2. CCTV & Surveillance Cameras (หน้าปัจจุบัน)**
 
 ---
 
