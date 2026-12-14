@@ -1,5 +1,5 @@
 # Security Controls in Daily Life
-**จัดทำโดย:** Naramon Silakul
+**Githubpage:** Naramon Silakul
 
 ---
 
