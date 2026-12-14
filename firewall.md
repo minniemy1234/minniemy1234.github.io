@@ -4,7 +4,7 @@
 ---
 
 ### 👥 สมาชิกกลุ่ม (คลิกที่ชื่อเพื่อดูหน้า GitHub Page ของแต่ละคน)
-* **1. Naramon Silakul (หน้าปัจจุบัน)**
+* [1. Naramon Silakul ↗](https://minniemy1234.github.io/firewall)
 * [2. Nisarat Kaewpok ↗](https://nisaratkaewpok.github.io/firewall)
 
 ![ภาพประกอบ Firewall](images/memder.jpg)
